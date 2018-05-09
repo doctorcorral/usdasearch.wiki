@@ -9,3 +9,6 @@ This poject includes:
 - A way to import raw USDA data
 - Tasks for indexing USDA data
 - A GraphQL interface to access such indexed data 
+
+![USDA Search components](https://github.com/ricardocorral/usdasearch/blob/wiki/wiki/usdasearchoverall.png)
+
