@@ -12,3 +12,5 @@ This poject includes:
 
 ![USDA Search components](https://github.com/ricardocorral/usdasearch/blob/wiki/wiki/usdasearchoverall.png)
 
+### GraphQL queries
+The most important searching endpoint is for looking a USDA item by name. Corresponding USDA entry and required nutritional info should be returned. 
